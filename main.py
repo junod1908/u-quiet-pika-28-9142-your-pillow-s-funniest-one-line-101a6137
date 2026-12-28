@@ -1,9 +1,9 @@
-# Seam Tattoo
-"""Seam Tattoo: write the one-line entry to /output/entry.txt."""
+# Stale Crepe Grievance
+"""Stale Crepe Grievance: write the one-line entry to /output/entry.txt."""
 
 import os
 
-LINE = "You press my seam into your cheek all night, then blame the mirror for the tattoo."
+LINE = "Every night you fold me into a taco, and by morning I'm a stale crepe with a grievance."
 LIMIT = 160
 
 
